@@ -1,0 +1,147 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f4f4f4;
+  color: #000;
+}
+
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.app__title {
+  margin: 0 0 16px;
+  font-size: 24px;
+}
+
+.board {
+  display: block;
+}
+
+.board__empty {
+  padding: 16px;
+  background: #fff;
+  border: 1px solid #ddd;
+  margin: 12px 0;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  padding: 12px;
+  background: #fff;
+  border: 1px solid #ddd;
+  margin-bottom: 12px;
+}
+
+.toolbar__field {
+  display: flex;
+  flex-direction: column;
+  font-size: 12px;
+  color: #555;
+}
+
+.toolbar__field select {
+  margin-top: 4px;
+  padding: 4px 6px;
+  font-size: 14px;
+}
+
+.toolbar__refresh {
+  padding: 6px 12px;
+  font-size: 14px;
+  margin-left: auto;
+  cursor: pointer;
+}
+
+.toolbar__refresh:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+.toolbar__chaos {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.banner {
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border: 1px solid;
+  font-size: 14px;
+}
+
+.banner p {
+  margin: 0;
+}
+
+.banner button {
+  margin-top: 8px;
+  padding: 4px 10px;
+}
+
+.banner--info {
+  background: #bd9d3c;
+}
+
+.banner--stale {
+  background: #fff6e0;
+  border-color: #e6c668;
+  color: #6b4f00;
+}
+
+.banner--error {
+  background: #fde6e6;
+  border-color: #e6a4a4;
+  color: #7a1f1f;
+}
+
+.last-updated {
+  font-size: 12px;
+  color: #666;
+  margin: 0 0 12px;
+}
+
+.group {
+  margin-bottom: 20px;
+  background: #fff;
+  border: 1px solid #ddd;
+}
+
+.group__header {
+  font-size: 16px;
+  margin: 0;
+  padding: 10px 12px;
+  background: #ececec;
+  border-bottom: 1px solid #ddd;
+}
+
+.flight-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+
+  th,
+  td {
+    text-align: left;
+    padding: 8px 12px;
+    border-bottom: 1px solid #eee;
+  }
+  th {
+    background: #fafafa;
+    font-weight: 600;
+  }
+
+  .flight-row__destination {
+    max-width: 360px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
